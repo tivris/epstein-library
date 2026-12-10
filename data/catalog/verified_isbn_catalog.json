@@ -1,0 +1,4749 @@
+[
+  {
+    "id": "isbn-9780199216109",
+    "title": "The search for peace in the Arab-Israeli conflict",
+    "authors": [
+      "Terje Rød-Larsen",
+      "Nur Laiq",
+      "Fabrice Aidan"
+    ],
+    "publicationYear": 2014,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780199216109",
+      "openLibraryWorkId": "OL30388974M"
+    },
+    "subjects": [
+      "Sources",
+      "Peace",
+      "Arab-Israeli conflict",
+      "Peace-building",
+      "Diplomatic negotiations in international disputes",
+      "Nahostkonflikt",
+      "Friedenspolitik"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01001296",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "the info to fill in for the order (for your staff): <table border=\"1\"><tr><td>ISBN number 978-0-19-921610-9</td></tr><tr><td>Title: The Search for Peace in the Arab Israeli Conflict/Rod-Larsen</td></",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00358854",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "the info to fill in for the order (for your staff): <table border=\"1\"><tr><td>ISBN number 978-0-19-921610-9</td></tr><tr><td>Title: The Search for Peace in the Arab Israeli Conflict/Rod-Larsen</td></",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02091580",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "you. I am writing below the info to fill in for the order (for your staff): ISBN number 978-0-19-921610-9 Title: The Search for Peace in the Arab Israeli Conflict /Rod-Larsen ```markdown",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02089981",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "the info to fill in for the order (for your staff): <table border=\"1\"><tr><td>ISBN number 978-0-19-921610-9</td></tr><tr><td>Title: The Search for Peace in the Arab Israeli Conflict/Rod-Larsen</td></",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00358855",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "the info to fill in for the order (for your staff): <table border=\"1\"><tr><td>ISBN number 978-0-19-921610-9</td></tr><tr><td>Title: The Search for Peace in the Arab Israeli Conflict/Rod-Larsen</td></",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02352709",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "the info to fill in for the order (for your staff): <table border=\"1\"><tr><td>ISBN =umber 978-0-19-921610-9</td></tr><tr><td>Title: The Search for Peace in the Arab =sraeli Conflict/Rod-Larsen</td></",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01000256",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "the info to fill in for the order (for your staff): <table border=\"1\"><tr><td>ISBN number 978-0-19-921610-9</td></tr><tr><td>Title: The Search for Peace in the Arab Israeli Conflict/Rod-Larsen</td></",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780071622448",
+    "title": "Clinical Genomics",
+    "authors": [
+      "Michael T. Murray",
+      "Mark Babyatski",
+      "Monica A. Giovanni"
+    ],
+    "publicationYear": 2013,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780071622448",
+      "openLibraryWorkId": "OL28508426M"
+    },
+    "subjects": [
+      "Medical genetics",
+      "Genomics",
+      "Clinical medicine",
+      "Pharmacogenetics",
+      "Clinical Medicine",
+      "Genetic Predisposition to Disease"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00378428",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "put out by the ACP to my knowledge). http://www.mcgrawhill.ca/professional/products/9780071622448/ Exciting times. More to follow soon once I have pricing and turn around times for",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00377601",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "out by the ACP to my knowledge). ```html http://www.mcgrawhill.ca/professional/products/9780071622448/ ``` Exciting times. More to follow soon once I have pricing and turn around times for",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00378343",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "put out by the ACP to my knowledge). http://www.mcgrawhill.ca/professional/products/9780071622448/ Exciting times. More to follow soon once I have pricing and turn around times for",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00378352",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "put out by the ACP to my knowledge). http://www.mcgrawhill.ca/professional/products/9780071622448/ Exciting times. More to follow soon once I have pricing and turn around times for",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00378349",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "put out by the ACP to my knowledge). http://www.mcgrawhill.ca/professional/products/9780071622448/ Exciting times. More to follow soon once I have pricing and turn around times for",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00378347",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "put out by the ACP to my knowledge). http://www.mcgrawhill.ca/professional/products/9780071622448/ Exciting times. More to follow soon once I have pricing and turn around times for",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781433076121",
+    "title": "ISBN 9781433076121",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781433076121"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01255713",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "... ## Loot.co.za: Sitemap ```html https://www.loot.co za/index.html/index2161.html ``` 9781433076121 1433076128 Korea North Investment, Trade Laws and ... Survey · National Security Management,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01298399",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "... ## Loot.co.za: Sitemap ```html https://www.loot.co za/index.html/index2161.html ``` 9781433076121 1433076128 Korea North Investment, Trade Laws and ... Survey · National Security Management,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01298723",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "... ## Loot.co.za: Sitemap ```html https://www.loot.co za/index.html/index2161.html ``` 9781433076121 1433076128 Korea North Investment, Trade Laws and ... Survey · National Security Management,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01297936",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "... ## Loot.co.za: Sitemap ```html https://www.loot.co za/index.html/index2161.html ``` 9781433076121 1433076128 Korea North Investment, Trade Laws and ... Survey · National Security Management,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01298869",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "... ## Loot.co.za: Sitemap ```html https://www.loot.co za/index.html/index2161.html ``` 9781433076121 1433076128 Korea North Investment, Trade Laws and ... Survey · National Security Management,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781920114916",
+    "title": "Environmental governance and climate change in Africa",
+    "authors": [
+      "Rose Mwebaza"
+    ],
+    "publicationYear": 2009,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1920114912",
+      "isbn13": "9781920114916",
+      "openLibraryWorkId": "OL45331118M"
+    },
+    "subjects": [
+      "Environmental policy",
+      "Environmental protection"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00720758",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "and Climate Change in Africa: Legal Perspectives (ISS Monograph EFTA00720758 167 ISBN 978-1-920114-91-6). The full monograph can be downloaded here: http://www.iss.org.za/pgcontent.php?UID=29763.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01090692",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "or donors. Authors contribute to ISS publications in their personal capacity. ## ISBN 978-1-920114-91-6 First published by the Institute for Security Studies, P O Box 1787, Brooklyn Square 0075",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00745185",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Governance and Climate Change in Africa: Legal Perspectives (ISS Monograph 167 ISBN 978-1-920114-91-6). The full monograph can be downloaded here: http://www.iss.org.za/pgcontent.php?UID=29763.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00745182",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Governance and Climate Change in Africa: Legal Perspectives (ISS Monograph 167 ISBN 978-1-920114-91-6). The full monograph can be downloaded here: http://www.iss.org.za/pgcontent.php?UID=29763.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781524758820",
+    "title": "Real magic",
+    "authors": [
+      "Dean I. Radin"
+    ],
+    "publicationYear": 2018,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1524758825",
+      "isbn13": "9781524758820",
+      "openLibraryWorkId": "OL26952962M"
+    },
+    "subjects": [
+      "Parapsychology",
+      "Magic",
+      "Telepathy"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02490386",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "a week or so: https://www.pen=uinrandomhouse.com/books/551604/real-magic-by-dean-radin-phd/9781524758820/=/a>. <https://www.penguinrandomhouse.c=m/books/551604/real-magic-by-dean-radin-phd/",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02490432",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "= week or so: https://=ww.penguinrandomhouse.com/books/551604/real-magic-by-dean-radin-=hd/9781524758820/ <https://www.penguinrandomhouse.com/books/551=04/real-magic-by-dean-radin-phd/9781524758820",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02490616",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "week or so: https:////=ww.penguinrandomhouse.com/books/551604/real-magic-by-dean-r=din-phd/9781524758820/ <https://www.penguinrandomhouse.com/books/551=04/real-magic-by-dean-radin-phd/9781524758820",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02488100",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "=758820/ <https://www.penguinrandomhouse.com/books/551=04/real-magic-by-dean-radin-phd/9781524758820/> . Gino Sent from my iPad ## ```markdown =A0 please note ``` The information contained",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780451495525",
+    "title": "The healing self",
+    "authors": [
+      "Deepak Chopra",
+      "Rudolph E. Tanzi"
+    ],
+    "publicationYear": 2018,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0451495527",
+      "isbn13": "9780451495525",
+      "openLibraryWorkId": "OL26940124M"
+    },
+    "subjects": [
+      "Mind and body therapies",
+      "Popular works",
+      "Integrative medicine",
+      "Immune system",
+      "Self-care, health",
+      "Biology",
+      "Healing"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": true
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02660492",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ".com/books/539323/=he-healing-self-by-deepak-chopra-md-and-rudolph-e-tanzi-phd/9780451495525/> ``` This email and an= files transmitted with it are confidential and intended solely for",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02506114",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": ".com/books/539323/the-healing=self-by-deepak-chopra-md-and-rudolph-e-tanzi-phd/9780451495525/> This email and any files transmitted with it are confidential and intended sole=y for the",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02505310",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ".com/books/539323/the-heali=g-self-by-deepak-chopra-md-and-rudolph-e-tanzi- phd/9780451495525/> This email and any files transmitted with it are confidential and in=ended solely for the",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02660272",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "=se.com/books/539323/the-healing-self-by-deepak-chopra-md-and-rudolph-e-tanz=-phd/9780451495525/> This email and an= files transmitted with it are confidential and intended solely for the",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9789749313558",
+    "title": "A Manual of Peace",
+    "authors": [],
+    "publicationYear": 2005,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "9749313550",
+      "isbn13": "9789749313558",
+      "openLibraryWorkId": "OL9770339M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00286476",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ": Dhammakaya Foundation, 2005 466p. 1. Buddhism I. Title 294.315 ```markdown ISBN 974-93135-5-0 ``` Printed in Thailand by : Craftsman Press Co.,Ltd 487/42 Soi Wattanasilp, Rajprarop Road",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01129103",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ": Dhammakaya Foundation, 2005 466p. 1. Buddhism I. Title 294.315 ```markdown ISBN 974-93135-5-0 ``` Printed in Thailand by: Craftsman Press Co.,Ltd 487/42 Soi Wattanasilp, Rajprarop",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01160176",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Living Bangkok: Dhammakaya Foundation, 2005 466p. 1. Buddhism I. Title 294.315 ISBN 974-93135-5-0 Printed in Thailand by : Craftsman Press Co.,Ltd 487/42 Soi Wattanasilp, EFTA01160178",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781623170240",
+    "title": "Accessing the healing power of the vagus nerve",
+    "authors": [
+      "Stanley Rosenberg"
+    ],
+    "publicationYear": 2016,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1623170249",
+      "isbn13": "9781623170240",
+      "openLibraryWorkId": "OL27216290M"
+    },
+    "subjects": [
+      "Alternative treatment",
+      "Anxiety",
+      "Mental Depression",
+      "Self-care, Health",
+      "Autism",
+      "PSYCHOLOGY / Neuropsychology",
+      "HEALTH & FITNESS / Alternative Therapies",
+      "MEDICAL / Holistic Medicine",
+      "Depression, mental",
+      "Self-care, health"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": true
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02638274",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": ", Dep=session, Trauma, and Autism: Stanley Rosenberg, BENJAMIN SHIELD, Stephen W.=Porges: 9781623170240: Amazon.com: Books <https://www.a=azon.com/Accessing-Healing-Power-Vagus- Nerve/dp/",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00809967",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "exercises for anxiety, depression, trauma, and autism / Stanley Rosenberg. pages cm ISBN 978-1-62317-024-0 (Trade paperback) — ISBN 978-1-62317-025-7 (Ebook) 1. Depression, Mental—Alternative",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02639045",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": ", Dep=session, Trauma, and Autism: Stanley Rosenberg, BENJAMIN SHIELD, Stephen W.=Porges: 9781623170240: Amazon.com: Books <https://www.amazon.com/Accessing-Healing-Powe=-Vagus- Nerve/dp/",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780062326782",
+    "title": "By the Late John Brockman",
+    "authors": [
+      "John Brockman"
+    ],
+    "publicationYear": 2014,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780062326782",
+      "openLibraryWorkId": "OL35787349M"
+    },
+    "subjects": [
+      "Human beings"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02711247",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", Anchor Books, 1973. Foreword copyright Â© 2014 by Hans Ulrich Obrist. All rights reserved. EPub Edition September 2014 ISBN 9780062326782 ```markdown EFTA_R1_02124762 EFTA02711247 ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01193978",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "© 2014 by Hans Ulrich Obrist. All rights reserved. EPub Edition September 2014 ISBN 9780062326782 EFTA01194295 # ABOUT THE PUBLISHER ## Australia HarperCollins Publishers Australia Pty.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02711232",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "By the Late John Brockman John Brockman HarperCollinsPublishers Text 314 pages 9780062326782 All rights reserved en ```markdown EFTA_R1_02124747 EFTA02711232 ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780195018349",
+    "title": "Nabokov's dark cinema",
+    "authors": [
+      "Alfred Appel, Jr."
+    ],
+    "publicationYear": 1974,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0195018346",
+      "isbn13": "9780195018349",
+      "openLibraryWorkId": "OL14959022M"
+    },
+    "subjects": [
+      "Fiction",
+      "Film and video adaptations",
+      "Motion pictures",
+      "Motion pictures and literature",
+      "Criticism and interpretation",
+      "Film adaptations"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": false,
+      "acquisition": true
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00748740",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": "Epstein <jeevacation@gmail.com> ```markdown buy http://www.amazon.com/exec/obidos/ISBN=0195018346/theenglishdepart ``` EFTA00748740",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01827323",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": ":</td><td>Mon 4/13/2009 1:49:51 PM</td></tr></tbody></table> ```markdown buy http://www.amazon.com/exec/obidos/ISBN=0195018346/theenglishdepart ``` ```markdown EFTA_R1_00202417 EFTA01827323 ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00881174",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": "Epstein <jeevacation@gmail.com> ``` ```markdown buy http://www.amazon.com/exec/obidos/ISBN=0195018346/theenglishdepart ``` EFTA00881174",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780525557999",
+    "title": "Possible Minds",
+    "authors": [
+      "John Brockman"
+    ],
+    "publicationYear": 2019,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0525557997",
+      "isbn13": "9780525557999",
+      "openLibraryWorkId": "OL27343076M"
+    },
+    "subjects": [
+      "Artificial intelligence",
+      "Social aspects",
+      "COMPUTERS",
+      "Intelligence (AI) & Semantics",
+      "Künstliche Intelligenz",
+      "Intelligence artificielle",
+      "Aspect social",
+      "General",
+      "Science"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01019557",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Minds: 25 Ways of Looking at AI\" Edited by John Brockman. Penguin Press, $28 (320p) ISBN 978-0-525-55799-9 https://www.publishersweekly.com/9780525557999 Brockman (THIS IDEA IS BRILLIANT, editor),",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01019559",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Minds: 25 Ways of Looking at AI\" Edited by John Brockman. Penguin Press, $28 (320p) ISBN 978-0-525-55799-9 https://www.publishersweekly.com/9780525557999 Brockman (THIS IDEA IS BRILLIANT, editor),",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01019562",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Minds: 25 Ways of Looking at AI\" Edited by John Brockman. Penguin Press, $28 (320p) ISBN 978-0-525-55799-9 https://www.publishersweekly.com/9780525557999 Brockman (THIS IDEA IS BRILLIANT, editor),",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781612190488",
+    "title": "The Annals Of Unsolved Crime",
+    "authors": [
+      "Edward Jay Epstein"
+    ],
+    "publicationYear": 2013,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781612190488",
+      "openLibraryWorkId": "OL26023622M"
+    },
+    "subjects": [
+      "Criminal investigation, united states",
+      "Crime, united states",
+      "Assassination",
+      "History",
+      "Investigation",
+      "Criminal investigation"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01187825",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "![Image 0-0](imgs/cropped_page0_idx0.jpg) # THE ANNALS OF UNSOLVED CRIME ```markdown 978-1-61219-048-8 ``` \"All crimes . . . solved\" $$26.00$$ THE MYSTERIES BEHIND HISTORY’S MOST NOTORIOUS #",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01136802",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "![Image 0-0](imgs/cropped_page0_idx0.jpg) # THE ANNALS OF UNSOLVED CRIME 978-1-61219-048-8 \"All crimes . . . solved\" $$27.00 / 431.00 \\text{ CAN}$$ THE UNTOLD STORY BEHIND HISTORY'S MOST",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01188251",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "(imgs/cropped_page0_idx0.jpg) RSVP: Michael@burnrate.com # THE ANNALS OF UNSOLVED CRIME 978-1-61219-048-8 \"All crimes . . . solved\" $$27.00 / $31.00 CAN$$ THE UNTOLD STORY BEHIND HISTORY'S MOST",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780007395286",
+    "title": "The third man",
+    "authors": [
+      "Peter Mandelson"
+    ],
+    "publicationYear": 2010,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0007395280",
+      "isbn13": "9780007395286",
+      "openLibraryWorkId": "OL24482625M"
+    },
+    "subjects": [
+      "Politics and government",
+      "Politicians",
+      "Labour Party (Great Britain)",
+      "Biography",
+      "Politicians, great britain",
+      "Great britain, politics and government, 1997-2010",
+      "Great britain, politics and government, 21st century",
+      "Great britain, biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02408920",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "review, ## THE THIRD MAN: Life at the Heart of New Labour by Peter Mandelson £25 ISBN 978 0 00 739528 6 After the maelstrom of media coverage and a week on the road attracting mega audiences at",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01816125",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "see below -- THE THIRD MAN: Life at the Heart of New Labour by Peter Mandelson £25 ISBN 978 0 00 739528 6 After the maelstrom of media coverage and a week on the road attracting mega audiences at",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00895118",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "see below ## THE THIRD MAN: Life at the Heart of New Labour by Peter Mandelson £25 ISBN 978 0 00 739528 6 After the maelstrom of media coverage and a week on the road attracting mega audiences at",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780195313314",
+    "title": "Beethoven",
+    "authors": [
+      "Barry Cooper"
+    ],
+    "publicationYear": 2008,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0195313313",
+      "isbn13": "9780195313314",
+      "openLibraryWorkId": "OL23638030M"
+    },
+    "subjects": [
+      "Composers",
+      "Biography",
+      "Piano music"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00531478",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "1 3. ^ Barry Cooper (8 October 2008). Beethoven. Oxford University Press. pp. 407-. ISBN 978-0-19-531331-4. Retrieved 15 April 2012. 4. ^ Thayer, Vol 1, p. 49 5. ^ Thorne, J. O. & Collocott, T.C.,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "1 3. ^ Barry Cooper (8 October 2008). Beethoven. Oxford University Press. pp. 407-. ISBN 978-0-19-531331-4. Retrieved 15 April 2012. 4. ^ Thayer, Vol 1, p. 49 5. ^ Thorne, J. O. & Collocott, T.C.,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781579652395",
+    "title": "Bouchon",
+    "authors": [
+      "Thomas Keller"
+    ],
+    "publicationYear": 2004,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1579652395",
+      "isbn13": "9781579652395",
+      "openLibraryWorkId": "OL23018751M"
+    },
+    "subjects": [
+      "French Cookery",
+      "Bouchon (Restaurant)",
+      "French Cooking",
+      "Cooking, french",
+      "Baking",
+      "Bouchon Bakery",
+      "Cuisine française"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00547621",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "and now a Los Angeles Times Bestseller. Bouchon Cookbook Hardcover, jacketed, $50.00 ISBN 1-57965-239-5 Books may be purchased by calling Bouchon Restaurant directly at [blank]. \"A paen to bistro",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00547619",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "and now a Los Angeles Times Bestseller. Bouchon Cookbook Hardcover, jacketed, $50.00 ISBN 1-57965-239-5 Books may be purchased by calling Bouchon Restaurant directly at [blank]. \"A paen to bistro",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780550180223",
+    "title": "Chambers Biographical Dictionary",
+    "authors": [
+      "John Thorne",
+      "T.C. Collocott"
+    ],
+    "publicationYear": 1984,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0550180222",
+      "isbn13": "9780550180223",
+      "openLibraryWorkId": "OL53233131M"
+    },
+    "subjects": [
+      "Biography, dictionaries"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00531478",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "., ed. (1986). Chambers Biographical Dictionary. Edinburgh: W & R Chambers Ltd. p. 114. ISBN 0-550-18022-2. 6. ^ Thayer, Vol 1, p. 53 7. ^ This is discussed in depth in Solomon, chapter 1. 8. ^ a b",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "., ed. (1986). Chambers Biographical Dictionary. Edinburgh: W & R Chambers Ltd. p. 114. ISBN 0-550-18022-2. 6. ^ Thayer, Vol 1, p. 53 7. ^ This is discussed in depth in Solomon, chapter 1. 8. ^ **a",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9783642283680",
+    "title": "Cryptography and Security: From Theory to Applications",
+    "authors": [
+      "David Naccache"
+    ],
+    "publicationYear": 2012,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9783642283680",
+      "openLibraryWorkId": "OL27028232M"
+    },
+    "subjects": [
+      "Computational complexity",
+      "Information Systems",
+      "Discrete Mathematics in Computer Science",
+      "Systems and Data Security",
+      "Computer networks",
+      "Computer science",
+      "Algorithm Analysis and Problem Complexity",
+      "Data Encryption",
+      "Data protection",
+      "Management of Computing and Information Systems"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00969870",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "`html http://www.uclouvain.be/crypto/people/show/2 http://link.springer.com/book/10.1007/978-3-642-28368-0/page/1 ``` and his impressive protege: ```html http://perso.uclouvain.be/fstandae/ ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01957437",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "`html http://www.uclouvain.be/crypto/people/show/2 http://link.springer.com/book/10.1007/978-3-642-28368-0/page/1 ``` and his impressive protege: ```text http://perso.uclouvain.be/fstandae/ ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781617040696",
+    "title": "ISBN 9781617040696",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781617040696"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01125320",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "/tr></table> ```markdown Copyright © by EJE Publication 2011 All Rights Reserved ISBN 978-1-61704-069-6 Revised July 23, 2012 ``` For Sir James Goldsmith EFTA01125320 # A THIRTY YEAR",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02700917",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "/tr></table> ```markdown Copyright © by EJE Publication 2011 All Rights Reserved ISBN 978-1-61704-069-6 Revised July 23, 2012 ``` For Sir James Goldsmith ```markdown EFTA_R1_02068594",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781858670232",
+    "title": "ISBN 9781858670232",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1858670233",
+      "isbn13": "9781858670232"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00017020",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Ltd. Alpha House, Unit 1, Marshgate, Stratton Road Swindon, Wilts, SN1 2PA England Printed in U.S.A. Product of Mexico ISBN 1 85867 023 3 ```markdown ISBN 1-85867-023-3 ``` EFTA00017020",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01301531",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", Stratton Road Swindon, Wilts, SN1 2PA England Printed in U.S.A. Product of Mexico ISBN 1 85867 023 3 ```markdown ISBN 1-85867-023-3 ``` ```markdown 9 781858 670232 ``` CONFIDENTIAL ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9789264201118",
+    "title": "ISBN 9789264201118",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9789264201118"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01207364",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "(Volume I, Revised edition, February 2014), PISA, OECD Publishing. http://dx.doi.org/10.1787/9789264201118-en, and calculations by the Washington Center for Equitable Growth based on the PISA scores.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01207294",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "(Volume I, Revised Edition, February 2014), PISA, OECD Publishing. http://tx.doi.org/10.1787/9789264201118-en, and calculations by the Washington Center for Equitable Growth based on the PISA scores.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780764551727",
+    "title": "Massage for dummies",
+    "authors": [
+      "Steve Capellini"
+    ],
+    "publicationYear": 1999,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0764551728",
+      "isbn13": "9780764551727",
+      "openLibraryWorkId": "OL19411133M"
+    },
+    "subjects": [
+      "Miniature books",
+      "Specimens",
+      "Massage",
+      "Health & Fitness",
+      "Nonfiction",
+      "Recreation"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01721097",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "written permission of the publisher. Library of Congress Catalog Card No.: 99-64908 ISBN: 0-7645-5172-8 Printed in the United States of America ```markdown 10987654321 ``` 1B/RT/QY/ZZ/IN",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00008020",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "written permission of the publisher. Library of Congress Catalog Card No.: 99-64908 ISBN: 0-7645-5172-8 Printed in the United States of America ```markdown 10987654321 ``` ```markdown 1B/RT/",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781528931212",
+    "title": "Reality",
+    "authors": [
+      "Holly Jackson"
+    ],
+    "publicationYear": 2020,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781528931212",
+      "openLibraryWorkId": "OL40312250M"
+    },
+    "subjects": [
+      "English literature"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": true
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00267140",
+        "relation": "rare_book_invoice",
+        "location": null,
+        "excerpt": "No:</td><td>30800</td><td>Due Date:</td><td>26-11-2020</td></tr><tr><td>ISBN:</td><td>9781528931212</td><td>REF:</td><td>Contract Payment</td></tr><tr><td>Author:</td><td>Ms. Jacqueline Pearce<",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00269149",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "/tr><tr><td>Book Title:</td><td>Reality</td><td>Home Sale:25%</td></tr><tr><td>ISBN:</td><td>9781528931212</td><td>Foreign Sale:25%</td></tr><tr><td>Book Price:</td><td>£11.99</td><td></td></tr><tr><",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781439100189",
+    "title": "Supercooperators",
+    "authors": [
+      "Martin A. Nowak",
+      "Roger Highfield"
+    ],
+    "publicationYear": 2011,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1439100187",
+      "isbn13": "9781439100189",
+      "openLibraryWorkId": "OL24494747M"
+    },
+    "subjects": [
+      "Mathematical models",
+      "Evolution (Biology)",
+      "Game theory",
+      "Cooperative societies",
+      "Spieltheorie",
+      "Evolution",
+      "Altruismus",
+      "Kooperation",
+      "Mathematisches Modell",
+      "Cooperation"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": false,
+      "acquisition": true
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01838016",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": "Re: Amazon.com: SuperCooperators: Altruism, Evolution, and Why We Need Each Other to Succeed(9781439100189): Martin Nowak, Roger Highfield: Books</td></tr></table> great , thanks, On Fri, Mar 18,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02032669",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": ": Amazon.com: SuperCooperators: Altruism, Evolution, and Why We Need Each Other to Succeed (9781439100189): Martin Nowak, Roger Highfield: Books http://www.amazon.com/SuperCooperators-Need-Each-",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9789264024076",
+    "title": "Tax Co-operation",
+    "authors": [
+      "OECD. Published by : OECD Publishing"
+    ],
+    "publicationYear": 2006,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "9264024077",
+      "isbn13": "9789264024076",
+      "openLibraryWorkId": "OL12900888M"
+    },
+    "subjects": [
+      "International cooperation",
+      "Government information",
+      "Taxation",
+      "Transparency in government"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01115824",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Field – 2006 Assessment by the OECD Global Forum on Taxation,” OECD Report No. ISBN-92-64-024077 http://www.oecd.org/tax/transparency/44430286.pdf. Id. at 7. ``` See generally, 10/2007",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01115643",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Field – 2006 Assessment by the OECD Global Forum on Taxation,” OECD Report No. ISBN-92-64-024077 http://www.oecd.org/tax/transparency/44430286.pdf. Id. at 7. ``` See generally, 10/2007",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9789264039025",
+    "title": "Tax co-operation",
+    "authors": [],
+    "publicationYear": 2007,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "9264039023",
+      "isbn13": "9789264039025",
+      "openLibraryWorkId": "OL17635587M"
+    },
+    "subjects": [
+      "International cooperation",
+      "Government information",
+      "Taxation",
+      "Transparency in government"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01115824",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Playing Field – 2007 Assessment by the Global Forum on Taxation,” Report No. ISBN-978-92-64-03902-5 (October 2007). 23. “Tax Administration: IRS’s Information Exchanges with Other",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01115643",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Playing Field – 2007 Assessment by the Global Forum on Taxation,” Report No. ISBN-978-92-64-03902-5 (October 2007). 23. “Tax Administration: IRS’s Information Exchanges with Other",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780529046826",
+    "title": "Trilogy of desire",
+    "authors": [
+      "Theodore Dreiser"
+    ],
+    "publicationYear": 1972,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0529046822",
+      "isbn13": "9780529046826",
+      "openLibraryWorkId": "OL5300459M"
+    },
+    "subjects": [
+      "Children's fiction",
+      "Manners and customs",
+      "Fiction"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01845657",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "/td><td>Fri 1/6/2012 11:44:56 AM</td></tr></table> http://www.alibris.com/search/books/isbn/9780529046826, please buy two copies,, one for me and one to be gift wrapped and sent to Leon ```markdown",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00926943",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "> Subject: Date: Fri, 06 Jan 2012 11:44:56 +0000 http://www.alibris.com/search/books/isbn/9780529046826, please buy two copies,, one for me and one to be gift wrapped and sent to Leon ```markdown",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780521848411",
+    "title": "UNIVERSE OR MULTIVERSE?; ED. BY BERNARD CARR.",
+    "authors": [
+      "Bernard Carr"
+    ],
+    "publicationYear": 2007,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0521848415",
+      "isbn13": "9780521848411",
+      "openLibraryWorkId": "OL22754185M"
+    },
+    "subjects": [
+      "Cosmogony",
+      "Congresses",
+      "Plurality of worlds",
+      "M-Theorie",
+      "Kosmologie",
+      "Viele-Welten-Deutung",
+      "Cosmology",
+      "Physics",
+      "Philosophy",
+      "Quantum cosmology"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00765501",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "or ```markdown Multiverse?\"): http://www.cambridge.org/catalogue/catalogue.asp?isbn=9780521848411 (one you will i think find quite interesting, on ``` MUSIC): http://www.templeton.org/",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00765503",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "or ```markdown Multiverse?\"): http://www.cambridge.org/catalogue/catalogue.asp?isbn=9780521848411 ``` (one you will i think find quite interesting, on MUSIC): http://www.templeton.org/",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781462541058",
+    "title": "Unconscious",
+    "authors": [
+      "Joel Weinberger",
+      "Valentina Stoycheva"
+    ],
+    "publicationYear": 2019,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781462541058",
+      "openLibraryWorkId": "OL28729043M"
+    },
+    "subjects": [
+      "Subconsciousness",
+      "Cognitive neuroscience"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01651648",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "by the Guilford Press (https://www.guilford.com/books/The-Unconscious/Weinberger-Stoycheva/9781462541058). The book focuses on how everyday unconscious processes shape our beliefs, attitudes,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      },
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01651658",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "by the Guilford Press (https://www.guilford.com/books/The-Unconscious/Weinberger-Stoycheva/9781462541058). The book focuses on how everyday unconscious processes shape our beliefs, attitudes,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780064440011",
+    "title": "A bargain for Frances",
+    "authors": [
+      "Russell Hoban",
+      "Lillian Hoban",
+      "Tomas Gonzalez"
+    ],
+    "publicationYear": 1992,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "006444001X",
+      "isbn13": "9780064440011",
+      "openLibraryWorkId": "OL1534433M"
+    },
+    "subjects": [
+      "Badgers, fiction",
+      "Friendship, fiction",
+      "Children's fiction",
+      "Juvenile literature",
+      "Fiction",
+      "Juvenile fiction",
+      "Friendship",
+      "Spanish language materials",
+      "Badgers",
+      "Easy Reading"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "![Image 3-2](imgs/cropped_page3_idx2.jpg) A Bargain for Frances, by Russell Hoban ISBN # 006444001X ![Image 3-3](imgs/cropped_page3_idx3.jpg) A Chair for My Mother, by Vera Williams ISBN #",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780688040741",
+    "title": "A chair for my mother",
+    "authors": [
+      "Vera B. Williams",
+      "Susan Rybin"
+    ],
+    "publicationYear": 1988,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0688040748",
+      "isbn13": "9780688040741",
+      "openLibraryWorkId": "OL21618140M"
+    },
+    "subjects": [
+      "Fiction",
+      "Saving and investment",
+      "Chairs",
+      "Family life",
+      "Bilingual",
+      "Hmong language materials",
+      "Family",
+      "Juvenile fiction",
+      "Blind",
+      "Books and reading"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "![Image 3-3](imgs/cropped_page3_idx3.jpg) A Chair for My Mother, by Vera Williams ISBN # 0688040748 ![Image 3-4](imgs/cropped_page3_idx4.jpg) Just Shopping With Mom, by Mercer Mayer ISBN #",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780684808949",
+    "title": "A good life",
+    "authors": [
+      "Benjamin C. Bradlee"
+    ],
+    "publicationYear": 1995,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0684808943",
+      "isbn13": "9780684808949",
+      "openLibraryWorkId": "OL1279561M"
+    },
+    "subjects": [
+      "Journalists",
+      "Biography",
+      "Washington Post (krant)",
+      "Journalistiek",
+      "Journalists, biography",
+      "Journalists, united states",
+      "Editors",
+      "Bradlee, benjamin c., 1921-2014"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01087854",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "-30189-2 Bradlee, Ben. *A Good Life: Newspapering and Other Adventures* (Simon & Schuster, October, 1995) ISBN 978-0-684-80894-9 ```markdown ***** ``` Page | 6 of 6 ```markdown EFTA01087859 ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780689711992",
+    "title": "Alexander, Who Used to Be Rich Last Sunday",
+    "authors": [
+      "Judith Viorst"
+    ],
+    "publicationYear": 1987,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0689711999",
+      "isbn13": "9780689711992",
+      "openLibraryWorkId": "OL24506830M"
+    },
+    "subjects": [
+      "Personal Finance",
+      "Humorous stories",
+      "Juvenile fiction",
+      "Fiction",
+      "Spanish language materials",
+      "Money",
+      "Alexander (Fictitious character : Viorst)",
+      "Finanzas personales",
+      "Ficción",
+      "Children's fiction"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "cropped_page3_idx1.jpg) Alexander, Who Used to Be Rich Last Sunday, by Judith Viorst ISBN # 0689711999 ![Image 3-2](imgs/cropped_page3_idx2.jpg) A Bargain for Frances, by Russell Hoban ISBN #",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781904341031",
+    "title": "BEETHOVEN; TRANS. BY ANTHEA BELL.",
+    "authors": [
+      "Martin Geck"
+    ],
+    "publicationYear": 2003,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1904341039",
+      "isbn13": "9781904341031",
+      "openLibraryWorkId": "OL22524531M"
+    },
+    "subjects": [
+      "Composers",
+      "Biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "87328-153-0. - Geck, Martin. Beethoven. Translated by Anthea Bell. London: Haus, 2003. ISBN 1-904341-03-9 (h), ISBN 1-904341-00-4 (p). - Goldschmidt, Harry: All About Beethoven's Immortal Beloved. A",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780025678309",
+    "title": "Beethoven",
+    "authors": [
+      "H. C. Robbins Landon"
+    ],
+    "publicationYear": 1975,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0025678302",
+      "isbn13": "9780025678309",
+      "openLibraryWorkId": "OL5058546M"
+    },
+    "subjects": [
+      "Composers",
+      "Pictorial works",
+      "Biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", H. C. Robbins; Göllerich, August (1970). Beethoven: a documentary study. Macmillan. ISBN 0-02-567830-2. OCLC 87180. - Lockwood, Lewis (2003). Beethoven: The Music And The Life. W. W. Norton. ISBN",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780060759742",
+    "title": "Beethoven",
+    "authors": [
+      "Edmund Morris"
+    ],
+    "publicationYear": 2005,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0060759747",
+      "isbn13": "9780060759742",
+      "openLibraryWorkId": "OL17178315M"
+    },
+    "subjects": [
+      "Composers",
+      "Biography",
+      "Music",
+      "Nonfiction"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ". Beethoven: The Universal Composer. New York: Atlas Books / HarperCollins, 2005. ISBN 0-06-075974-7. - Rosen, Charles. The Classical Style: Haydn, Mozart, Beethoven. Expanded ed. New York: W.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780060759759",
+    "title": "Beethoven",
+    "authors": [
+      "Edmund Morris"
+    ],
+    "publicationYear": 2010,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0060759755",
+      "isbn13": "9780060759759",
+      "openLibraryWorkId": "OL24089545M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ". ^ Morris, Edmund (2010). Beethoven: The Universal Composer. HarperCollins. p. 213. ISBN 978-0-06-075975-9. Retrieved 3 August 2011. EFTA00536858 EFTA00536859 101. ^ Copying Beethoven at the",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780393326383",
+    "title": "Beethoven",
+    "authors": [
+      "Lewis Lockwood"
+    ],
+    "publicationYear": 2005,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0393326381",
+      "isbn13": "9780393326383",
+      "openLibraryWorkId": "OL7454160M"
+    },
+    "subjects": [
+      "Composers",
+      "Criticism and interpretation",
+      "Biography",
+      "Music, german",
+      "Music, history and criticism, 18th century",
+      "New York Times reviewed"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "87180. - Lockwood, Lewis (2003). Beethoven: The Music And The Life. W. W. Norton. ISBN 978-0-393-32638-3. - Lorenz, Michael (2011). \"Die 'Enttarnte Elise'. Elisabeth Röckels kurze Karriere als",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9783761816219",
+    "title": "Beethoven (Abhandlungen Zum Schweizerischen Recht)",
+    "authors": [
+      "Klaus Kropfinger"
+    ],
+    "publicationYear": 2001,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "3761816219",
+      "isbn13": "9783761816219",
+      "openLibraryWorkId": "OL12864959M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Number: 27056305 - Kropfinger, Klaus. *Beethoven*. Verlage Bärenreiter/Metzler, 2001. ISBN 3-7618-1621-9. - Martin, Russell. *Beethoven's Hair*. New York: Broadway Books, 2000. ISBN 978-0-7679-0350",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781904341000",
+    "title": "Beethoven (Life & Times Series) (Life&Times series)",
+    "authors": [
+      "Martin Geck"
+    ],
+    "publicationYear": 2005,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1904341004",
+      "isbn13": "9781904341000",
+      "openLibraryWorkId": "OL8771231M"
+    },
+    "subjects": [
+      "Musicians, biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ". Beethoven. Translated by Anthea Bell. London: Haus, 2003. ISBN 1-904341-03-9 (h), ISBN 1-904341-00-4 (p). - Goldschmidt, Harry: All About Beethoven's Immortal Beloved. A Stocktaking. Transl.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780825672682",
+    "title": "Beethoven (Revised Edition)",
+    "authors": [
+      "Maynard Solomon"
+    ],
+    "publicationYear": 2001,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0825672686",
+      "isbn13": "9780825672682",
+      "openLibraryWorkId": "OL8165271M"
+    },
+    "subjects": [
+      "Composers",
+      "Biographies",
+      "Biography",
+      "Compositeurs"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ". - Solomon, Maynard (2001). Beethoven (2nd revised ed.). New York: Schirmer Books. ISBN 0-8256-7268-6. - Stanley, Glenn (ed) (2000). The Cambridge Companion to Beethoven. Cambridge: Cambridge",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780198166726",
+    "title": "Beethoven and His World",
+    "authors": [
+      "Peter Clive"
+    ],
+    "publicationYear": 2001,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0198166729",
+      "isbn13": "9780198166726",
+      "openLibraryWorkId": "OL7397191M"
+    },
+    "subjects": [
+      "Composers",
+      "Friends and associates",
+      "Dictionaries",
+      "Biography",
+      "Music, history and criticism",
+      "Composers, biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Beethoven and His World: A Biographical Dictionary. New York: Oxford University Press. ISBN 0-19-816672-9. - **Cooper, Barry** (2008). *Beethoven*. Oxford University Press US. ISBN 978-0-19-531331-4",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780691070735",
+    "title": "Beethoven and his world",
+    "authors": [
+      "Michael P Steinberg"
+    ],
+    "publicationYear": 2000,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0691070725",
+      "isbn13": "9780691070735",
+      "openLibraryWorkId": "OL16985411M"
+    },
+    "subjects": [
+      "Criticism and interpretation"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", Michael P. (2000). Beethoven and his world. Princeton University Press. pp. 39-40. ISBN 978-0-691-07073-5. Retrieved 4 August 2011. 64. ^ Cooper (2008), p. 150 65. ^ Cooper (2008), p. 185 66. ^",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780520211582",
+    "title": "Beethoven and the Construction of Genius",
+    "authors": [
+      "Tia DeNora"
+    ],
+    "publicationYear": 1997,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0520211588",
+      "isbn13": "9780520211582",
+      "openLibraryWorkId": "OL7710442M"
+    },
+    "subjects": [
+      "Appreciation",
+      "Intellectual life",
+      "Music",
+      "Philosophy and aesthetics",
+      "Social aspects",
+      "Social aspects of Music",
+      "Música",
+      "Aspectes socials",
+      "Vida intel·lectual",
+      "Composers, austria"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "in Vienna, 1792-1803\". Berkeley, California: University of California Press, 1995. ISBN 0-520-21158-8. - Dorfmüller, Kurt; Gertsch, Norbert; Ronge, Julia (ed.). Ludwig van Beethoven. Thematisch",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780674063792",
+    "title": "Beethoven essays",
+    "authors": [
+      "Maynard Solomon"
+    ],
+    "publicationYear": 1990,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0674063791",
+      "isbn13": "9780674063792",
+      "openLibraryWorkId": "OL19077002M"
+    },
+    "subjects": [
+      "Composers",
+      "Biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "61. ^ Solomon, Maynard (1990). Beethoven essays. Harvard University Press. p. 124. ISBN 978-0-674-06379-2. Retrieved 4 August 2011. 62. ^ Steinberg, Michael P. (2006). Listening to reason: culture",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780313315879",
+    "title": "Beethoven in Person",
+    "authors": [
+      "Peter J. Davies"
+    ],
+    "publicationYear": 2001,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0313315876",
+      "isbn13": "9780313315879",
+      "openLibraryWorkId": "OL9477193M"
+    },
+    "subjects": [
+      "Composers",
+      "Health",
+      "Biography",
+      "Composers, austria",
+      "Deafness",
+      "Persons With Hearing Impairments",
+      "Famous Persons"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "in Person: His Deafness, Illnesses, and Death. Westport, Conn.: Greenwood Press, 2001. ISBN 0-313-31587-6. - DeNora, Tia. \"Beethoven and the Construction of Genius: Musical Politics in Vienna, 1792-",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780767903509",
+    "title": "Beethoven's Hair",
+    "authors": [
+      "Russell Martin"
+    ],
+    "publicationYear": 2000,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0767903501",
+      "isbn13": "9780767903509",
+      "openLibraryWorkId": "OL16989439M"
+    },
+    "subjects": [
+      "Death and burial",
+      "Music",
+      "Nonfiction",
+      "Relics",
+      "History",
+      "Composers, biography",
+      "Hair, analysis",
+      "Health",
+      "Hair",
+      "Analysis"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "-7618-1621-9. - Martin, Russell. *Beethoven's Hair*. New York: Broadway Books, 2000. ISBN 978-0-7679-0350-9. - Meredith, William (2005). \"The History of Beethoven's Skull Fragments\". The Beethoven",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780393301892",
+    "title": "Conversations With Kennedy",
+    "authors": [
+      "Benjamin C. Bradlee"
+    ],
+    "publicationYear": 1984,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0393301893",
+      "isbn13": "9780393301892",
+      "openLibraryWorkId": "OL7452601M"
+    },
+    "subjects": [
+      "Kennedy, john f. (john fitzgerald), 1917-1963"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01087854",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Bradlee, Ben. Conversations With Kennedy (W W Norton & Co Inc, November 1, 1984) ISBN 978-0-393-30189-2 Bradlee, Ben. *A Good Life: Newspapering and Other Adventures* (Simon & Schuster, October,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780769215051",
+    "title": "Elvis Costello a Singing Dictionary",
+    "authors": [
+      "Elvis Costello"
+    ],
+    "publicationYear": 1999,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "076921505X",
+      "isbn13": "9780769215051",
+      "openLibraryWorkId": "OL8066724M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01101147",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "selling agent for the United States and Canada, Warner Bros. Publications, 1980. ISBN 0-7692-1505-X. Sheet music, chords, and lyrics for works 1977-1980. ```markdown ****** ``` Page | 16 of",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780674072732",
+    "title": "Evolution and Human Sexual Behavior",
+    "authors": [
+      "Peter B. Gray",
+      "Justin R. Garcia"
+    ],
+    "publicationYear": 2013,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780674072732",
+      "openLibraryWorkId": "OL28498169M"
+    },
+    "subjects": [
+      "Human evolution",
+      "Sex",
+      "Anthropological aspects",
+      "Sexual Behavior",
+      "Psychology",
+      "Biological Evolution",
+      "Sexuality",
+      "Sex (Biology)",
+      "Sex (Psychology)"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00949840",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", Evolution and Human Sexual Behavior: ```html http://www.hup.harvard.edu/catalog.php?isbn=9780674072732 ``` ```markdown Forwarded message From: Garcia, Justin R Date: Fri, Dec 7, 2012 at 5:10",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780521827003",
+    "title": "Evolutionary conservation biology",
+    "authors": [
+      "Denis Couvet"
+    ],
+    "publicationYear": 2004,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0521827000",
+      "isbn13": "9780521827003",
+      "openLibraryWorkId": "OL18166648M"
+    },
+    "subjects": [
+      "Evolutionary genetics",
+      "Adaptation (Biology)",
+      "Conservation biology",
+      "Nature",
+      "Effect of human beings on",
+      "Biodiversity conservation",
+      "Nature, effect of human beings on"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00760692",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ".org - □ □-___ Li ___ □ □ D http://www.cambridge.org/us/catalogue/catalogue.asp?isbn=0521827000 - □ □-___ , D ___ □ □ J http://www.fas.harvard.edu/~ped/research/publications/2004/",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781476777634",
+    "title": "Greatest Story Ever Told--So Far",
+    "authors": [
+      "Lawrence Maxwell Krauss"
+    ],
+    "publicationYear": 2017,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781476777634",
+      "openLibraryWorkId": "OL37443505M"
+    },
+    "subjects": [
+      "Reality",
+      "Space and time",
+      "Fourth dimension",
+      "Quantum theory",
+      "Cosmology"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00285909",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "``` Library of Congress Cataloging-in-Publication Data ISBN 978-1-4767-7761-0 ISBN 978-1-4767-7763-4 (ebook) ```text 12/16/16 3:06 PM ``` ```markdown 2P_GreatestStoryEverTold_AC.indd 6 ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781932444155",
+    "title": "Green interior design and construction",
+    "authors": [
+      "U.S. Green Building Council"
+    ],
+    "publicationYear": 2009,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1932444157",
+      "isbn13": "9781932444155",
+      "openLibraryWorkId": "OL44939299M"
+    },
+    "subjects": [
+      "Buildings",
+      "Repair and reconstruction",
+      "Sustainable buildings",
+      "Design and construction",
+      "Interior decoration",
+      "Environmental aspects",
+      "Leadership in Energy and Environmental Design Green Building Rating System"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00281516",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "and Renovation of Commercial and Institutional Interiors Projects 2009 Edition ISBN # 978-1-932444-15-5 ``` ## ACKNOWLEDGMENTS The LEED Reference Guide for Green Interior Design and",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780470524183",
+    "title": "Guidebook to the LEED certification process",
+    "authors": [
+      "Michelle Cottrell"
+    ],
+    "publicationYear": 2011,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0470524189",
+      "isbn13": "9780470524183",
+      "openLibraryWorkId": "OL25001532M"
+    },
+    "subjects": [
+      "Leadership in Energy and Environmental Design Green Building Rating System",
+      "Sustainable buildings",
+      "Design and construction",
+      "Sustainable architecture"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00281185",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "for Core & Shell, and LEED for Commercial Interiors (Sustainable Design), Wiley, 2011, ISBN: 978-0470524183. 4. Diamond, Jared, Guns, Germs, and Steel, W.W. Norton and Company, 1999, ISBN: 978-0-393-",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780393317558",
+    "title": "Guns, germs, and steel",
+    "authors": [
+      "Jared Diamond"
+    ],
+    "publicationYear": 1999,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0393317552",
+      "isbn13": "9780393317558",
+      "openLibraryWorkId": "OL39467240M"
+    },
+    "subjects": [
+      "prize:pulitzer=1998",
+      "Ethnology",
+      "Criticism and interpretation",
+      "Culture diffusion",
+      "Effect of environment on",
+      "Civilization",
+      "Human beings",
+      "Social evolution",
+      "History",
+      "Sociale evolutie"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00281185",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ". 4. Diamond, Jared, Guns, Germs, and Steel, W.W. Norton and Company, 1999, ISBN: 978-0-393-31755-8. EFTA00281191 Last updated 1/15/2017 ## **Resources:** http://www.usgbc.org ##",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9783642554469",
+    "title": "Histamine Intolerance",
+    "authors": [
+      "Reinhart Jarisch"
+    ],
+    "publicationYear": 2014,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9783642554469",
+      "openLibraryWorkId": "OL34381747M"
+    },
+    "subjects": [
+      "Histamine"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02324858",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Intolerance – Histamine and =easickness Reinhart Jarisch Publisher: Springer ISBN: 978-3-642-55446-9 (Print) 978-3-642-55447-6 =Online) ``` <sup>2</sup>Histamine and Histamine Intolerance <",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9783642554476",
+    "title": "Histamine Intolerance",
+    "authors": [
+      "Reinhart Jarisch"
+    ],
+    "publicationYear": 2014,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9783642554476",
+      "openLibraryWorkId": "OL37218438M"
+    },
+    "subjects": [
+      "Histamine"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02324858",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "and =easickness Reinhart Jarisch Publisher: Springer ISBN: 978-3-642-55446-9 (Print) 978-3-642-55447-6 =Online) ``` <sup>2</sup>Histamine and Histamine Intolerance <http://www.ajcn.org/content",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780670025299",
+    "title": "How to Create a Mind",
+    "authors": [
+      "Ray Kurzweil"
+    ],
+    "publicationYear": 2012,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0670025291",
+      "isbn13": "9780670025299",
+      "openLibraryWorkId": "OL25423653M"
+    },
+    "subjects": [
+      "Brain",
+      "Localization of functions",
+      "Artificial intelligence",
+      "Self-consciousness (Awareness)",
+      "nyt:combined-print-and-e-book-nonfiction=2012-12-02",
+      "New York Times bestseller",
+      "Brain, localization of functions",
+      "Awareness"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02029995",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "at BnT]<http://cts.vresp.com/c/?KurzweilAINetworkInc/65c0278413/c776192ecb/73b49a0e88/ean%9780670025299></td></tr><tr><td>[image: Link to Book Website]<http://cts.vresp.com/c/?",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780642794055",
+    "title": "ISBN 9780642794055",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0642794057",
+      "isbn13": "9780642794055"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00268109",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "AGENCY EFTA00268152 ![Image 44-37](imgs/cropped_page44_idx37.jpg) ```markdown ISBN 0-642-79405-7 ISSN 1445-9760 ``` The mission of ARPANSA is to provide the scientific expertise and",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780696222474",
+    "title": "ISBN 9780696222474",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780696222474"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00610481",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "BOLT <A></td><td></td></tr><tr><td>2009.85</td><td></td><td>197.00</td></tr><tr><td>9780696222474</td><td>PLUMBING 123 <A></td><td>11.78</td></tr><tr><td>092097243309</td><td>TAPCON 1/4",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780808026105",
+    "title": "ISBN 9780808026105",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780808026105"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01221462",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "coincidental and the publisher disclaims any responsibility of liability therefore. ISBN 978-0-8080-2610-5 ©2010 CCH. All Rights Reserved. <table border=\"1\"><tr><td>4025 W. Peterson Ave.</td></tr",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780865346611",
+    "title": "ISBN 9780865346611",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780865346611"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Changing Image of Beethoven: A Study in Mythmaking. Books.google.com.au. 2008-05-30. ISBN 978-0-86534-661-1. Retrieved 2012-09-20.</td></tr><tr><td>103.</td><td>^ \"The History of Symphony Hall\",",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780956190444",
+    "title": "ISBN 9780956190444",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780956190444"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00997764",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "and Bob Giffords > >>> 2009 > >>> Centre for the Study of Financial Innovation, ISBN: 978-0-9561904-4-4, 62 pages. > >>> One last Long Finance approach has been insured utility banking. For a",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781478968283",
+    "title": "ISBN 9781478968283",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781478968283"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02301133",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "cd</td></tr></table> ```html http://www.booksamillion.com/p/Filthy-Rich/James=Patterson/9781478968283 <http://www.booksamillion.com/p/Filthy-Rich/Jame=-Patterson/9781478968283> ``` ## ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781565552913",
+    "title": "ISBN 9781565552913",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1565552911",
+      "isbn13": "9781565552913"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01091385",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "L (ed.), Proceedings of the Agent-Directed Simulation Symposium. SCS Press, USA, ISBN: 1-56555-291-1, 2005, pp. 198-204. ## DNA microsatellites 19. Hill† D, Ndifon W, Nkwanta A. Differential",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781617040863",
+    "title": "ISBN 9781617040863",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781617040863"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01839062",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Nowhere Redux ```markdown Copyright © by EJE Publication 2012 All Rights Reserved ISBN 9781617040863 ``` Parts of this book appeared in The New York Review Of Books ## **Contents** <table><",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781623170257",
+    "title": "ISBN 9781623170257",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781623170257"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00809967",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "autism / Stanley Rosenberg. pages cm ISBN 978-1-62317-024-0 (Trade paperback) — ISBN 978-1-62317-025-7 (Ebook) 1. Depression, Mental—Alternative treatment. 2. Anxiety—Alternative treatment.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781626200906",
+    "title": "ISBN 9781626200906",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781626200906"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01220520",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "or join our Facebook page BUSINESS International Edition $$497.00 \\text{ US}$$ ISBN 978-1-62620-090-6 ![Image 297-3](imgs/cropped_page297_idx3.jpg) ```markdown 9∥ 781626 ∥ 200906 ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9782380415537",
+    "title": "ISBN 9782380415537",
+    "authors": [],
+    "publicationYear": null,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9782380415537"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00134151",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "GRAND CONCOURSE BRONX NY 05</td><td>04124510148792766</td><td>-$22.50</td></tr><tr><td>9782380415537 LENOX AVE NEW YORK NY 05</td><td>04124510148792766</td><td>-$31.75</td></tr><tr><td>0415EL",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780460042352",
+    "title": "International Cyclopaedia of Music and Musicians",
+    "authors": [
+      "B Bohle"
+    ],
+    "publicationYear": 1975,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0460042351",
+      "isbn13": "9780460042352",
+      "openLibraryWorkId": "OL28015752M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "International Cyclopedia of Music and Musicians. London: J.M. Dent & Sons LTD, 1975. ISBN 0-460-04235-1. - Davies, Peter J. The Character of a Genius: Beethoven in Perspective. Westport, Conn.:",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780307119728",
+    "title": "Just shopping with mom",
+    "authors": [
+      "Mercer Mayer"
+    ],
+    "publicationYear": 1989,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0307119726",
+      "isbn13": "9780307119728",
+      "openLibraryWorkId": "OL2063822M"
+    },
+    "subjects": [
+      "Juvenile fiction",
+      "Little Critter (Fictitious character)",
+      "Shopping",
+      "Family life",
+      "Grocery shopping",
+      "Picture books for children",
+      "Children's fiction",
+      "Shopping, fiction"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "![Image 3-4](imgs/cropped_page3_idx4.jpg) Just Shopping With Mom, by Mercer Mayer ISBN # 0307119726 ![Image 3-5](imgs/cropped_page3_idx5.jpg) ```markdown Ox-Cart Man, by Donald Hall ISBN #",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780520237469",
+    "title": "Late Beethoven",
+    "authors": [
+      "Maynard Solomon"
+    ],
+    "publicationYear": 2003,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0520237463",
+      "isbn13": "9780520237469",
+      "openLibraryWorkId": "OL7711631M"
+    },
+    "subjects": [
+      "Last years",
+      "Composers",
+      "Criticism and interpretation",
+      "Biography",
+      "Composers, austria",
+      "Composers, biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Beethoven: Music, Thought, Imagination. Berkeley: University of California Press, 2003. ISBN 0-520-23746-3. - Sullivan, J. W. N., Beethoven: His Spiritual Development New York: Alfred A. Knopf, 1927.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780787976668",
+    "title": "Lessons in Learning, e-Learning, and Training",
+    "authors": [
+      "Roger C. Schank"
+    ],
+    "publicationYear": 2005,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0787976660",
+      "isbn13": "9780787976668",
+      "openLibraryWorkId": "OL8149386M"
+    },
+    "subjects": [
+      "Employees",
+      "Training of",
+      "Computer-assisted instruction",
+      "Organizational learning",
+      "Data processing",
+      "Internet in education",
+      "Employees, training of"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02411665",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", and Training: Perspectives and Guidance for the Enlightened Trainer, Pfeiffer, 2005. ISBN 0787976660. I do not find a title \"Coloring Outside the Box\" listed. -Charles Harper On Jun 21, 2010,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9783319960463",
+    "title": "Life Concepts from Aristotle to Darwin",
+    "authors": [
+      "Lucas John Mix"
+    ],
+    "publicationYear": 2018,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "3319960466",
+      "isbn13": "9783319960463",
+      "openLibraryWorkId": "OL28194494M"
+    },
+    "subjects": [
+      "Life",
+      "Soul",
+      "Life (Biology)"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02622603",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "within the larger universe. I hope you’ll take a look. https://www.palgrave.com/us/book/9783319960463 <https://urldefense.proofpoint.com/v2/url?u=https-3A__www.palgrave.com_us_book_9783319960463&",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780060545765",
+    "title": "Like dreamers",
+    "authors": [
+      "Yossi Klein Halevi"
+    ],
+    "publicationYear": 2013,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780060545765",
+      "openLibraryWorkId": "OL31144558M"
+    },
+    "subjects": [
+      "History",
+      "Parachute troops",
+      "Biography",
+      "Arab-Israeli conflict",
+      "Israel. Tseva haganah le-Yiśra'el. Ḥel-ha-tsanḥanim",
+      "Israel",
+      "Israel. Tseva haganah le-Yiśraʼel",
+      "New York Times reviewed",
+      "Israel, biography",
+      "Israel, history, military"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01756297",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", “Like Dreamers<http://www.harpercollins.com/books/Like-Dreamers-Yossi-=lein-Halevi/?isbn=9780060545765>,” the next phase of Porat’s life mi=sion was revealed. He read, in his hospital bed, an",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780691126166",
+    "title": "Listening to Reason",
+    "authors": [
+      "Michael P. Steinberg"
+    ],
+    "publicationYear": 2006,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "069112616X",
+      "isbn13": "9780691126166",
+      "openLibraryWorkId": "OL7759178M"
+    },
+    "subjects": [
+      "Music",
+      "History and criticism",
+      "Subjectivity in music",
+      "Music, history and criticism, 19th century",
+      "General"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "subjectivity, and nineteenth-century music. Princeton University Press. pp. 59–60. ISBN 978-0-691-12616-6. Retrieved 4 August 2011. 63. ^ Burnham, Scott G.; Steinberg, Michael P. (2000). Beethoven",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9783873281530",
+    "title": "Ludwig van Beethoven",
+    "authors": [
+      "Kurt Dorfmüller",
+      "Norbert Gertsch",
+      "Julia Ronge",
+      "Gertraut Haberkamp"
+    ],
+    "publicationYear": 2014,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "3873281538",
+      "isbn13": "9783873281530",
+      "openLibraryWorkId": "OL44765005M"
+    },
+    "subjects": [
+      "Thematic catalogs",
+      "Bibliography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "des Werkverzeichnisses von Georg Kinsky und Hans Halm. 2 Vols. Munich: Henle, 2014. ISBN 978-3-87328-153-0. - Geck, Martin. Beethoven. Translated by Anthea Bell. London: Haus, 2003. ISBN 1-904341-",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780253327420",
+    "title": "Musical meaning in Beethoven",
+    "authors": [
+      "Robert S. Hatten"
+    ],
+    "publicationYear": 1994,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0253327423",
+      "isbn13": "9780253327420",
+      "openLibraryWorkId": "OL1416450M"
+    },
+    "subjects": [
+      "Criticism and interpretation",
+      "Music",
+      "Semiotics",
+      "Music, history and criticism, 19th century",
+      "Critique et interprétation",
+      "Sémiotique et musique",
+      "Individual Composer & Musician",
+      "Semiotiek",
+      "Structuuranalyse",
+      "Expressie"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "S. (1994). Musical Meaning in Beethoven. Bloomington, IN: Indiana University Press. ISBN 0-253-32742-3. - Kornyei, Alexius. *Beethoven in Martonvasar*. Verlag, 1960. OCLC Number: 27056305 -",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781883011192",
+    "title": "Novels 1955-1962",
+    "authors": [
+      "Vladimir Nabokov"
+    ],
+    "publicationYear": 1996,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1883011191",
+      "isbn13": "9781883011192",
+      "openLibraryWorkId": "OL27910127M"
+    },
+    "subjects": [
+      "fiction",
+      "coming-of-age",
+      "Girls in fiction",
+      "Fiction in English",
+      "Girls",
+      "Drama",
+      "Middle-aged men",
+      "Russian fiction",
+      "Middle-aged men in fiction",
+      "Long Now Manual for Civilization"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": false,
+      "acquisition": true
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01149428",
+        "relation": "shipping_manifest",
+        "location": null,
+        "excerpt": "of America 10/28/1996 ``` (See a bookseller to order this item) ```markdown Product # 9781883011192 ``` B & N Sales Rank: 513733 Orders Arrive in 3 - 4 Business Days (Includes Ground",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780140504415",
+    "title": "Ox-cart man",
+    "authors": [
+      "Donald Hall",
+      "Barbara Conney"
+    ],
+    "publicationYear": 1983,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0140504419",
+      "isbn13": "9780140504415",
+      "openLibraryWorkId": "OL3166036M"
+    },
+    "subjects": [
+      "Fiction",
+      "Children's fiction",
+      "New england, fiction",
+      "Caldecott Medal",
+      "Children's stories",
+      "Juvenile fiction",
+      "Farm life",
+      "Historical fiction",
+      "Seasons",
+      "Domestic animals"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "![Image 3-5](imgs/cropped_page3_idx5.jpg) ```markdown Ox-Cart Man, by Donald Hall ISBN # 0140504419 ``` ![Image 3-6](imgs/cropped_page3_idx6.jpg) Sheep in a Shop, by Nancy Shaw ISBN #",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9789264201132",
+    "title": "PISA 2012 Results",
+    "authors": [
+      "OECD"
+    ],
+    "publicationYear": 2013,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "9264201130",
+      "isbn13": "9789264201132",
+      "openLibraryWorkId": "OL51659410M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01207364",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Student the Chance to Succeed (Volume II), PISA, OECD Publishing. http://dx.doi.org/10.1787/9789264201132-en, and calculations by the Washington Center for Equitable Growth based on the PISA scores.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9789289307734",
+    "title": "Present status of biogenic amines in foods in Nordic countries",
+    "authors": [
+      "Nordic Council of Ministers"
+    ],
+    "publicationYear": 2002,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "9289307730",
+      "isbn13": "9789289307734",
+      "openLibraryWorkId": "OL59442301M"
+    },
+    "subjects": [
+      "Biogenic amines",
+      "Food",
+      "Toxicology"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00566738",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ". Present status of biogenic amines in foods in Nordic countries. Tema Nord 2002:524 (ISBN: 92-893-0773-0). Cited by: Sarkadi L. Histamine in food. In: Falus A, Grosman N, Darvas Z, eds. Histamine:",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781450325851",
+    "title": "Proceedings of the 2014 ACM International Conference on Object Oriented Programming Systems Languages and Applications",
+    "authors": [
+      "Andrew Black"
+    ],
+    "publicationYear": 2014,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781450325851",
+      "openLibraryWorkId": "OL48750673M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02702508",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", Oregon, USA: Copyright is held by the author. Publication rights licensed to ACM. ACM 978-1-4503-2585-1/14/10...$15.00: http://dx.doi.org/10.1145/2661136.2661155 ``` 1 ```markdown",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780521814218",
+    "title": "Quantum Theory at the Crossroads",
+    "authors": [
+      "Guido Bacciagaluppi",
+      "Antony Valentini"
+    ],
+    "publicationYear": 2009,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780521814218",
+      "openLibraryWorkId": "OL28426988M"
+    },
+    "subjects": [
+      "Quantum theory",
+      "Congresses",
+      "Physics, congresses",
+      "Conseil de physique (5th : 1927 : Brussels, Belgium)"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00981180",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "EFTA00981180 \"Quantum Theory at the Crossroads\" (Cambridge University Press, 2009), available at http://www.cambridge.org/catalogue/catalogue.asp?isbn=9780521814218 ```markdown EFTA00981181 ```",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781101884973",
+    "title": "Quantum healing",
+    "authors": [
+      "Deepak Chopra"
+    ],
+    "publicationYear": 2015,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1101884975",
+      "isbn13": "9781101884973",
+      "openLibraryWorkId": "OL27196593M"
+    },
+    "subjects": [
+      "Holistic medicine",
+      "Psychophysiology",
+      "Mind and body",
+      "Mente y cuerpo",
+      "Medicina holi stica",
+      "Psicologi a fisiolo gica",
+      "Holistic Health",
+      "History",
+      "BODY, MIND & SPIRIT / Meditation",
+      "BODY, MIND & SPIRIT / Healing / General"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": false,
+      "acquisition": true
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00823020",
+        "relation": "amazon_order",
+        "location": null,
+        "excerpt": "Healing (Revised and Updated): Exploring the Frontiers of Mind/Body Medicine: Deepak Chopra: 9781101884973: Amazon.com: Books ```markdown www.amazon.com ``` Quantum Healing (Revised and Updated):",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781101906026",
+    "title": "Radical Beauty",
+    "authors": [
+      "Deepak Chopra",
+      "Kimberly Snyder"
+    ],
+    "publicationYear": 2016,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781101906026",
+      "openLibraryWorkId": "OL48583243M"
+    },
+    "subjects": [
+      "Beauty, personal",
+      "Self-actualization (psychology)",
+      "Women, health and hygiene"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01742666",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", October 11, 2016 11:38:59 AM <table border=\"1\"><tr><td>OutlookEmoji-1473730260309</td><td>9781101906026</td><td>p0</td><td>v4</td><td>s192x300.jpg</td></tr><tr><td>OutlookEmoji-1473730260309</td><",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780743456814",
+    "title": "Sex and the city",
+    "authors": [
+      "Amy Sohn"
+    ],
+    "publicationYear": 2002,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0743456815",
+      "isbn13": "9780743456814",
+      "openLibraryWorkId": "OL24944627M"
+    },
+    "subjects": [
+      "Sex and the city (Television program)",
+      "Television programs",
+      "Motion pictures"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02335360",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ".com with the subject \"SATC.\" http://www.simonsays.com/book/default_book.cfm?isbn=0743456815&areaid=33 ```markdown EFTA_R1_01282663 EFTA02335360 ``` ## Coming Monday! Coming Monday!",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780395706725",
+    "title": "Sheep in a Shop",
+    "authors": [
+      "Nancy E. Shaw"
+    ],
+    "publicationYear": 1994,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0395706726",
+      "isbn13": "9780395706725",
+      "openLibraryWorkId": "OL7467516M"
+    },
+    "subjects": [
+      "Children's fiction",
+      "Sheep, fiction",
+      "Shopping, fiction",
+      "Stories in rhyme"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "``` ![Image 3-6](imgs/cropped_page3_idx6.jpg) Sheep in a Shop, by Nancy Shaw ISBN # 0395706726 ![Image 3-7](imgs/cropped_page3_idx7.jpg) The Berenstain Bears & Mama’s New Job, by Stan &",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780618249060",
+    "title": "Silent Spring",
+    "authors": [
+      "Rachel Carson"
+    ],
+    "publicationYear": 2002,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0618249060",
+      "isbn13": "9780618249060",
+      "openLibraryWorkId": "OL3670355M"
+    },
+    "subjects": [
+      "Pesticides",
+      "Biological control",
+      "Toxicology",
+      "Pesticides and wildlife",
+      "Insect pests",
+      "Environmental aspects of Pesticides",
+      "Environmental aspects",
+      "Wildlife conservation",
+      "Pesticidas",
+      "Pollution"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00281185",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", Silent Spring, Houghton Mifflin Company; Anniversary edition (October 22, 2002), ISBN-10: 0618249060, ISBN-13: 978-0618249060 3. *** USGBC, LEED Commercial Interiors V3.0 Reference Guide 2009,",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781609010812",
+    "title": "Sustainable design for interior environments",
+    "authors": [
+      "Susan M. Winchip"
+    ],
+    "publicationYear": 2011,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781609010812",
+      "openLibraryWorkId": "OL25249786M"
+    },
+    "subjects": [
+      "Sustainable buildings",
+      "Interior architecture",
+      "Buildings, environmental engineering",
+      "Design and construction",
+      "Buildings",
+      "Environmental engineering"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00281185",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "for Interior Environments, Second Edition, Fairchild Publications, New York, 2011, ISBN: 978-1-60901-081-2. 2. *** Carson, Rachel, Silent Spring, Houghton Mifflin Company; Anniversary edition (",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780807752661",
+    "title": "Teaching minds",
+    "authors": [
+      "Roger C. Schank"
+    ],
+    "publicationYear": 2011,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0807752665",
+      "isbn13": "9780807752661",
+      "openLibraryWorkId": "OL24906612M"
+    },
+    "subjects": [
+      "Cognitive learning",
+      "Cognitive science",
+      "Education",
+      "Psychology of Learning",
+      "Lernpsychologie",
+      "Learning, Psychology of"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01120099",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "of Congress Cataloging-in-Publication Data | ISBN | Number | | :--- | :--- | | ISBN 978-0-8077-5266-1 | (paper) | | ISBN 978-0-8077-5267-8 | (hardcover) | Printed on acid-free paper",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780691027029",
+    "title": "Thayer's life of Beethoven",
+    "authors": [
+      "Alexander Wheelock Thayer"
+    ],
+    "publicationYear": 1970,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0691027021",
+      "isbn13": "9780691027029",
+      "openLibraryWorkId": "OL14952675M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "(1970). Thayer's Life of Beethoven (2 vols). Princeton: Princeton University Press. ISBN 0-691-02702-1.</li></ul> ## Other sources - Albrecht, Theodore, and Elaine Schwensen, \"More Than Just",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780394968810",
+    "title": "The Berenstain bears and mama's new job",
+    "authors": [
+      "Stan Berenstain"
+    ],
+    "publicationYear": 1984,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0394968816",
+      "isbn13": "9780394968810",
+      "openLibraryWorkId": "OL24833212M"
+    },
+    "subjects": [
+      "Bears",
+      "Mothers",
+      "Employment",
+      "Family life",
+      "Fiction",
+      "Children's fiction",
+      "Bears, fiction",
+      "Berenstain bears (fictitious characters), fiction"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ".jpg) The Berenstain Bears & Mama’s New Job, by Stan & Jan Berenstain ISBN # 0394868811 ![Image 3-8](imgs/cropped_page3_idx8.jpg) The Berenstain Bears’ Trouble With Money, by",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780394859170",
+    "title": "The Berenstain bears' trouble with money",
+    "authors": [
+      "Stan Berenstain"
+    ],
+    "publicationYear": 1983,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0394859170",
+      "isbn13": "9780394859170",
+      "openLibraryWorkId": "OL3161522M"
+    },
+    "subjects": [
+      "Personal Finance",
+      "Money-making projects",
+      "Bears",
+      "Money",
+      "Juvenile fiction",
+      "Fiction",
+      "Moneymaking projects",
+      "Children's fiction",
+      "Bears, fiction",
+      "Berenstain bears (fictitious characters), fiction"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ".jpg) The Berenstain Bears’ Trouble With Money, by Stan & Jan Berenstain ISBN # 0394859170 ![Image 3-9](imgs/cropped_page3_idx9.jpg) The Purse, by Kathy Caple ISBN # 0395629810 3",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780521580748",
+    "title": "The Cambridge companion to Beethoven",
+    "authors": [
+      "Jonathan Cross"
+    ],
+    "publicationYear": 2000,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0521580749",
+      "isbn13": "9780521580748",
+      "openLibraryWorkId": "OL380523M"
+    },
+    "subjects": [
+      "Criticism and interpretation"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ") (2000). The Cambridge Companion to Beethoven. Cambridge: Cambridge University Press. ISBN 0-521-58074-9. - Steblin, Rita (2009). \"A dear, enchanting girl who loves me and whom I love': New Facts",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780313319136",
+    "title": "The Character of a Genius",
+    "authors": [
+      "Peter J. Davies"
+    ],
+    "publicationYear": 2001,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0313319138",
+      "isbn13": "9780313319136",
+      "openLibraryWorkId": "OL10420095M"
+    },
+    "subjects": [
+      "Composers",
+      "Psychology",
+      "Biography"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "of a Genius: Beethoven in Perspective. Westport, Conn.: Greenwood Press, 2002. ISBN 0-313-31913-8. - Davies, Peter J. Beethoven in Person: His Deafness, Illnesses, and Death. Westport, Conn.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780393317121",
+    "title": "The Classical Style",
+    "authors": [
+      "Charles Rosen"
+    ],
+    "publicationYear": 1998,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0393317129",
+      "isbn13": "9780393317121",
+      "openLibraryWorkId": "OL7453468M"
+    },
+    "subjects": [
+      "Classicism in music",
+      "Criticism and interpretation",
+      "History and criticism",
+      "Music",
+      "Musique",
+      "Critique et interprétation",
+      "Muziek",
+      "Histoire et critique",
+      "Classicisme dans la musique",
+      "Musikalischer Stil"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Mozart, Beethoven. Expanded ed. New York: W. W. Norton, 1998. ISBN 0-393-04020-8 (hc); ISBN 0-393-31712-9 (pb). - Sachs, Harvey (2010). The Ninth: Beethoven and the World in 1824. London: Faber.",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781476777610",
+    "title": "The Greatest Story Ever Told - So Far",
+    "authors": [
+      "Lawrence Maxwell Krauss"
+    ],
+    "publicationYear": 2017,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781476777610",
+      "openLibraryWorkId": "OL26239355M"
+    },
+    "subjects": [
+      "Fourth dimension",
+      "Space and time",
+      "Cosmology",
+      "Reality",
+      "Quantum theory"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00285909",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "```text 10987654321 ``` Library of Congress Cataloging-in-Publication Data ISBN 978-1-4767-7761-0 ISBN 978-1-4767-7763-4 (ebook) ```text 12/16/16 3:06 PM ``` ```markdown",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780329531669",
+    "title": "The Lorax",
+    "authors": [
+      "Dr. Seuss"
+    ],
+    "publicationYear": 1971,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0394823370",
+      "isbn13": "9780329531669",
+      "openLibraryWorkId": "OL5087062M"
+    },
+    "subjects": [
+      "Stories in rhyme",
+      "Children's stories"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00281197",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "local pollution problem. [1. Stories in rhyme] I. Title. PZ8.3.G276Lo [E] 74-158378 ISBN: 0-394-82337-0 (trade); 0-394-92337-5 (lib. bdg.) Manufactured in the United States of America 45 46 47 48",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780385036351",
+    "title": "The Milton Cross New Encyclopedia of the Great Composers and Their Music",
+    "authors": [
+      "Milton John Cross",
+      "David Ewen"
+    ],
+    "publicationYear": 1969,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0385036353",
+      "isbn13": "9780385036351",
+      "openLibraryWorkId": "OL46541326M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "of the Great Composers and Their Music*. Garden City, New Jersey: Doubleday. ISBN 0-385-03635-3. OCLC 17791083. - Kerman, Joseph; Tyson, Alan; Burnham, Scott G. \"Ludwig van Beethoven\". In",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780571221455",
+    "title": "The Ninth",
+    "authors": [
+      "Harvey Sachs"
+    ],
+    "publicationYear": 2010,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0571221459",
+      "isbn13": "9780571221455",
+      "openLibraryWorkId": "OL31390868M"
+    },
+    "subjects": [
+      "History and criticism",
+      "Music",
+      "Romanticism in music",
+      "History",
+      "Political aspects",
+      "Social aspects",
+      "Symphonies (Beethoven, Ludwig van)",
+      "Music, social aspects",
+      "Europe, history, 19th century",
+      "Music, history and criticism, 19th century"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ". - Sachs, Harvey (2010). The Ninth: Beethoven and the World in 1824. London: Faber. ISBN 978-0-571-22145-5. - Solomon, Maynard. Late Beethoven: Music, Thought, Imagination. Berkeley: University of",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780395629819",
+    "title": "The Purse",
+    "authors": [
+      "Kathy Caple"
+    ],
+    "publicationYear": 1992,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0395629810",
+      "isbn13": "9780395629819",
+      "openLibraryWorkId": "OL7467091M"
+    },
+    "subjects": [
+      "Children's fiction",
+      "Money, fiction"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00316056",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "# 0394859170 ![Image 3-9](imgs/cropped_page3_idx9.jpg) The Purse, by Kathy Caple ISBN # 0395629810 3 MONEY AS YOU GROW BOOK CLUB | Program Facilitator's Implementation Guide EFTA00316059 ##",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780393040203",
+    "title": "The classical style",
+    "authors": [
+      "Charles Rosen"
+    ],
+    "publicationYear": 1997,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0393040208",
+      "isbn13": "9780393040203",
+      "openLibraryWorkId": "OL989080M"
+    },
+    "subjects": [
+      "Classicism in music",
+      "Criticism and interpretation",
+      "History and criticism",
+      "Music",
+      "Musique",
+      "Critique et interprétation",
+      "Muziek",
+      "Histoire et critique",
+      "Classicisme dans la musique",
+      "Musikalischer Stil"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00536839",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Classical Style: Haydn, Mozart, Beethoven. Expanded ed. New York: W. W. Norton, 1998. ISBN 0-393-04020-8 (hc); ISBN 0-393-31712-9 (pb). - Sachs, Harvey (2010). The Ninth: Beethoven and the World in",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780394720241",
+    "title": "The power broker",
+    "authors": [
+      "Robert A. Caro"
+    ],
+    "publicationYear": 1975,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0394720245",
+      "isbn13": "9780394720241",
+      "openLibraryWorkId": "OL5189501M"
+    },
+    "subjects": [
+      "Urban renewal",
+      "New york (n.y.), history",
+      "Moses, robert, 1888-1981",
+      "City planning, united states",
+      "History",
+      "Politics and government",
+      "Moses, robert , 1888-1981",
+      "Group processes",
+      "Persuasive communication",
+      "Na9085.m68 c37 1974"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00281185",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Caro, Robert, The Power Broker: Robert Moses and the Fall of New York, Vintage, 1975, ISBN: 978-0394720241. 3. Cottrell, Michelle, Guidebook to the LEED Certification Process: For LEED for New",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780060155605",
+    "title": "The triumph of politics",
+    "authors": [
+      "David Alan Stockman"
+    ],
+    "publicationYear": 1986,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0060155604",
+      "isbn13": "9780060155605",
+      "openLibraryWorkId": "OL2551845M"
+    },
+    "subjects": [
+      "Economic policy",
+      "Government spending policy",
+      "Politics and government",
+      "Budget",
+      "Política y gobierno",
+      "Kritik",
+      "Economische politiek",
+      "Umschulungswerkstätten für Siedler und Auswanderer",
+      "Öffentlicher Haushalt",
+      "Appropriations and expenditures"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01169590",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Reagan Administration titled The Triumph of Politics: Why the Reagan Revolution Failed (ISBN 0060155604), in which he specifically criticized the failure of congressional Republicans to endorse a",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781642935318",
+    "title": "TrafficKing",
+    "authors": [
+      "Conchita Sarnoff",
+      "Laura Copland"
+    ],
+    "publicationYear": 2020,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9781642935318",
+      "openLibraryWorkId": "OL37476716M"
+    },
+    "subjects": [],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA00072359",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "case published April 2016 https://www.simonandschuster.com/books/TrafficKing ```markdown 9781642935318 ``` <table border=\"1\"><tr><td>Executive Director</td></tr><tr><td>Alliance to Rescue",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780415455190",
+    "title": "Travels within the Body",
+    "authors": [
+      "Dr Ornella Corazza"
+    ],
+    "publicationYear": 2008,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0415455197",
+      "isbn13": "9780415455190",
+      "openLibraryWorkId": "OL10207410M"
+    },
+    "subjects": [
+      "Near-death experiences",
+      "Expériences de mort imminente",
+      "BODY, MIND & SPIRIT",
+      "Parapsychology",
+      "Near-Death Experience",
+      "Nahtoderfahrung",
+      "Mort imminente",
+      "Nära-döden-upplevelser"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01017431",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Death Experience (https://www.bookdepository.com/Near-Death-Experiences-Ornella-Corazza/9780415455190? redirected=true&utm_medium=Google&utm_campaign=Base6&utm_source=HK&utm_content=Near-Death-",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9784431539353",
+    "title": "Trust",
+    "authors": [
+      "Toshio Yamagishi"
+    ],
+    "publicationYear": 2011,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9784431539353",
+      "openLibraryWorkId": "OL25546971M"
+    },
+    "subjects": [
+      "Animal behavior",
+      "Sociology",
+      "Applied Psychology",
+      "Consciousness",
+      "Philosophy (General)",
+      "Social aspects",
+      "Trust",
+      "Social psychology",
+      "Globalization",
+      "Behavioural Sciences"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02508792",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "/06/22/met-toshio-yama.html He has a good book on trust. http://www.springer.com/us/book/9784431539353 I’ll try to find a paper that describes his point after my =alk... - Joi=?xml version=.0\"",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780521882392",
+    "title": "Visions of discovery",
+    "authors": [
+      "Raymond Y. Chiao"
+    ],
+    "publicationYear": 2010,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn13": "9780521882392",
+      "openLibraryWorkId": "OL24580012M"
+    },
+    "subjects": [
+      "Science",
+      "Popular works",
+      "Consciousness",
+      "Cosmology",
+      "Science, popular works"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02414652",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": ", Robert J. Russell, Gerald Gabrielse</li></ul> ```markdown • Hardback ``` - ISBN: 9780521882392 - 826 pages - Publication date: October 2010 - 185 b/w illus. - Dimensions: 247 x 174 mm",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9780743276948",
+    "title": "What remains",
+    "authors": [
+      "Carole Radziwill"
+    ],
+    "publicationYear": 2005,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "0743276949",
+      "isbn13": "9780743276948",
+      "openLibraryWorkId": "OL20944750M"
+    },
+    "subjects": [
+      "Television journalists",
+      "Women journalists",
+      "Biography",
+      "Women, united states, biography",
+      "Cancer, patients, biography",
+      "Kennedy family",
+      "Kennedy, john f. (john fitzgerald), 1960-1999",
+      "Journalists, biography",
+      "Television broadcasting, biography",
+      "Kennedy, john f., jr., 1960-1999"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA02333155",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "Radziwill. Format:, Hardcover. Pub. Date:, 26 September, 2005. Publisher:, Scribner. ISBN:, 0743276949 ... This once a day Google Alert is brought to you by Google. <table><tr><td>Remove</td><td>",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "isbn-9781569659045",
+    "title": "World commercial nuclear reactor business",
+    "authors": [
+      "Carolyn Bailey Doty"
+    ],
+    "publicationYear": 2002,
+    "editionNotes": null,
+    "identifiers": {
+      "isbn10": "1569659044",
+      "isbn13": "9781569659045",
+      "openLibraryWorkId": "OL31639979M"
+    },
+    "subjects": [
+      "Nuclear industry",
+      "Nuclear power plants",
+      "Market surveys"
+    ],
+    "signalSummary": {
+      "possession": false,
+      "engagement": true,
+      "acquisition": false
+    },
+    "evidence": [
+      {
+        "modality": "text",
+        "sourceDataset": "ishumilin/epstein-files-ocr-complete",
+        "sourceRef": "EFTA01113381",
+        "relation": "email_mention",
+        "location": null,
+        "excerpt": "AND DRUG DELIVERY BIO113B August 2014 Jackson Highsmith Project Analyst ISBN: 1-56965-904-4 BCC Research 49 Walnut Park, Building 2 Wellesley, MA 02481 USA (toll-free within the USA",
+        "bbox": null,
+        "confidence": 0.95,
+        "verified": false
+      }
+    ]
+  }
+]

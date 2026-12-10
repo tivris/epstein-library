@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BookRecord",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "authors",
+    "evidence"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Canonical local identifier (e.g. Open Library work key or slug)."
+    },
+    "title": {
+      "type": "string"
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "publicationYear": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "editionNotes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Notable edition details (e.g. first edition, annotated)."
+    },
+    "identifiers": {
+      "type": "object",
+      "properties": {
+        "isbn10": {
+          "type": "string"
+        },
+        "isbn13": {
+          "type": "string"
+        },
+        "openLibraryWorkId": {
+          "type": "string"
+        },
+        "worldcatOclc": {
+          "type": "string"
+        }
+      }
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "signalSummary": {
+      "type": "object",
+      "properties": {
+        "possession": {
+          "type": "boolean"
+        },
+        "engagement": {
+          "type": "boolean"
+        },
+        "acquisition": {
+          "type": "boolean"
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "modality",
+          "sourceDataset",
+          "sourceRef",
+          "relation",
+          "confidence"
+        ],
+        "properties": {
+          "modality": {
+            "type": "string",
+            "enum": [
+              "text",
+              "vision"
+            ]
+          },
+          "sourceDataset": {
+            "type": "string"
+          },
+          "sourceRef": {
+            "type": "string",
+            "description": "Document ID, page number, email ID, or image filename."
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "shelf_photo",
+              "amazon_order",
+              "rare_book_invoice",
+              "shipping_manifest",
+              "email_mention",
+              "email_recommendation",
+              "memo",
+              "manuscript",
+              "other"
+            ]
+          },
+          "location": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Property or room if known (e.g. Manhattan townhouse, Palm Beach, Little Saint James)."
+          },
+          "excerpt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "bbox": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "verified": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    }
+  }
+}

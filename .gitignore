@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Build artifacts
+build/
+compile_commands.json
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# Datasets and large artifacts
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.parquet
+*.sqlite
+*.db
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+data/catalog/full_ocr_offline.json
+data/catalog/curated_text_offline.json
+data/catalog/curated_text_catalog.json
+data/catalog/master_raw_catalog.json
+scripts/colab/__pycache__/
